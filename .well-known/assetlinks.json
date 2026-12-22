@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.taqwa.halaqat",
+      "sha256_cert_fingerprints": [
+        "E5:0D:90:03:B5:0A:79:DA:E2:32:0A:54:5B:65:5A:A6:6B:7E:37:2A:46:39:BB:3E:71:32:0B:4D:8E:83:56:26"
+      ]
+    }
+  }
+]
